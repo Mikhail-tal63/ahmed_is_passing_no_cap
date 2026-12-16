@@ -1,0 +1,14 @@
+C:\Users\lenovo\Desktop\visual\lib_project\lib_project\bin\Debug\lib_project.exe.config
+C:\Users\lenovo\Desktop\visual\lib_project\lib_project\bin\Debug\lib_project.exe
+C:\Users\lenovo\Desktop\visual\lib_project\lib_project\bin\Debug\lib_project.pdb
+C:\Users\lenovo\Desktop\visual\lib_project\lib_project\bin\Debug\lib_project.xml
+C:\Users\lenovo\Desktop\visual\lib_project\lib_project\obj\Debug\lib_project.login.resources
+C:\Users\lenovo\Desktop\visual\lib_project\lib_project\obj\Debug\lib_project.Resources.resources
+C:\Users\lenovo\Desktop\visual\lib_project\lib_project\obj\Debug\lib_project.vbproj.GenerateResource.Cache
+C:\Users\lenovo\Desktop\visual\lib_project\lib_project\obj\Debug\lib_project.exe
+C:\Users\lenovo\Desktop\visual\lib_project\lib_project\obj\Debug\lib_project.xml
+C:\Users\lenovo\Desktop\visual\lib_project\lib_project\obj\Debug\lib_project.pdb
+C:\Users\lenovo\Desktop\visual\lib_project\lib_project\obj\Debug\lib_project.books.resources
+C:\Users\lenovo\Desktop\visual\lib_project\lib_project\obj\Debug\lib_project.dashboard.resources
+C:\Users\lenovo\Desktop\visual\lib_project\lib_project\obj\Debug\lib_project.bookcopies.resources
+C:\Users\lenovo\Desktop\visual\lib_project\lib_project\obj\Debug\lib_project.members.resources
